@@ -13,15 +13,16 @@ html {
   font-size: 16px; /* 1rem = 16px everywhere */
 }
 body {
-  background-color: #fff8f4;
-  color: #22313f;
-  font-family:
-    Bricolage Grotesque,
-    "Redaction 35",
-    Arial,
-    sans-serif;
-  font-size: "1 rem";
-  line-height: 1.6;
+    margin: 0;
+    background-color: #fff8f4;
+    color: #22313f;
+    font-family:
+        Bricolage Grotesque,
+        "Redaction 35",
+        Arial,
+        sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
 }
 h1 {
   color: #a52a2a;
@@ -203,13 +204,154 @@ tbody tr:nth-child(even) {
     background-color: #f5e5df;
 }
 
-/* Your turn 1: Card hover */
+
 .card:hover {
     background-color: #f5b3a0;
 }
 
-/* Your turn 2: Links to your own HTML pages */
+
 a[href$=".html"]::after {
     content: " →";
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+}
+
+
+/* ---------- Images and Logo ---------- */
+
+#logo,
+header img {
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+header img {
+    border: 4px solid white;
+    border-radius: 50%;
+}
+
+
+/* ---------- Navigation ---------- */
+
+nav a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #c76f55;
+    border-radius: 6px;
+}
+
+
+/* ---------- Skill Labels ---------- */
+
+label[for^="lvl"] {
+    display: inline-block;
+    width: 7rem;
+}
+
+
+/* ---------- Sections and Cards ---------- */
+
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+}
+
+aside {
+    border-left: 6px solid #c76f55;
+}
+
+.card {
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #d5b9ad;
+    border-left: 4px solid #c76f55;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+/* Prevent images and videos from overflowing */
+
+.card img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
+}
+
+
+/* ---------- Forms ---------- */
+
+fieldset {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #d5b9ad;
+    border-radius: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    padding: 0.4rem;
+}
+
+
+/* ---------- Tables ---------- */
+
+table {
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #c5d0de;
+    padding: 0.5rem 0.75rem;
+}
+
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+
+
+/* ---------- Lists ---------- */
+
+ul ul {
+    list-style-type: square;
 }
 
