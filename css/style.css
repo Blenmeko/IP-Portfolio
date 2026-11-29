@@ -63,3 +63,36 @@ pre {
 mark {
   background-color: rgba(245, 166, 35, 0.35);
 }
+/*Element selector*/
+p{
+    margin-bottom: 1rem;
+}
+
+/*class selector*/
+.content-section{
+    padding:1.5rem;
+    margin: 1rem 0;
+}
+/*ID selector*/
+#about{
+    background-color:#f5b3a0;
+}
+/*Grouping selector*/
+h1, h2, h3{
+    font-family:"Bricolage Grotesque", "Redaction 35",Arial, sans-serif;
+}
+/*descendant selector*/
+nav a {
+    color: #c76f55;
+    font-weight: 600;
+}
+
+/*child selector*/
+nav > a{
+    text-decoration: none;
+}
+/*universal selector*/
+*{
+    box-sizing: border-box;
+}
+
