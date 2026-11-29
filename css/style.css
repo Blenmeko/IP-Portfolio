@@ -3,22 +3,30 @@ Portfolio stylesheet — Blen Mekonnen
 ========================================== */
 /* ---------- Base ---------- */
 /* Palette 
-Primary  #F5B3A0   (blue) 
-Dark     #342521   (dark blue-grey) 
-Accent   hsl(14, 50%, 56%)   (orange) 
-Light    #FFF8F4  (light background) 
-Buttons  #C76F55
+Primary  #F5B3A0   (peach) 
+Dark     #342521   (dark brown) 
+Accent   hsl(14, 50%, 56%)   (terracotta) 
+Light    #FFF8F4  (light cream) 
+Buttons  #C76F55 (terracotta)
 */
+html {
+  font-size: 16px; /* 1rem = 16px everywhere */
+}
 body {
-  background-color: #fff8f4; 
+  background-color: #fff8f4;
   color: #22313f;
-  font-family:Bricolage Grotesque,"Redaction 35", Arial, sans-serif;
+  font-family:
+    Bricolage Grotesque,
+    "Redaction 35",
+    Arial,
+    sans-serif;
   font-size: "1 rem";
   line-height: 1.6;
 }
 h1 {
   color: #a52a2a;
   text-align: center;
+  font-size: 2.5rem;
   font-weight: 700;
   font-display: block;
   font-family:
@@ -34,16 +42,18 @@ h2 {
   text-transform: uppercase;
   letter-spacing: 2px;
   font-weight: 600;
+  font-size: 1.8rem;
 }
 h3 {
   color: hsl(0, 59%, 41%);
+  font-size: 1.2rem;
 }
 a {
   color: #1f5fa8;
-  text-decoration: none; /* removes the underline */
+  text-decoration: none;
 }
 blockquote {
-  font-size: 1.2em; /* 1.2 × the size of its parent */
+  font-size: 1.2em;
   font-style: italic;
 }
 code,
@@ -52,17 +62,4 @@ pre {
 }
 mark {
   background-color: rgba(245, 166, 35, 0.35);
-}
-html {
-  font-size: 16px; /* 1rem = 16px everywhere */
-}
-
-h1 {
-  font-size: 2.5rem;
-} /* 40px */
-h2 {
-  font-size: 1.8rem;
-} /* about 29px */
-h3 {
-  font-size: 1.2rem;
 }
