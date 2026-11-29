@@ -96,3 +96,120 @@ nav > a{
     box-sizing: border-box;
 }
 
+/* ==========================================
+   LAB 18 — Attribute Selectors,
+   Pseudo-elements & Pseudo-classes
+========================================== */
+
+/* ---------- Part A: Attribute Selectors ---------- */
+
+/* Style form inputs */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #c76f55;
+    border-radius: 6px;
+    padding: 0.6rem;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* Abbreviations with tooltips */
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+/* Make buttons uppercase */
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* ---------- Part B: Pseudo-elements ---------- */
+
+/* External links */
+a[href^="https"]::after {
+    content: " ↗";
+}
+
+/* Email links */
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+/* Phone links */
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+/* Downloadable files */
+a[download]::before {
+    content: "⬇ ";
+}
+
+/* Decorate section headings */
+h2::before {
+    content: "// ";
+    color: #c76f55;
+}
+
+/* Highlight the first line after section headings */
+h2 + p::first-line {
+    font-weight: 600;
+}
+
+
+/* ---------- Part C: Pseudo-classes ---------- */
+
+/* Link states: LoVe HAte */
+a:link {
+    color: #c76f55;
+}
+
+a:visited {
+    color: #8b5147;
+}
+
+a:hover {
+    color: #d88936;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #a52a2a;
+}
+
+/* Button hover effects */
+.btn:hover {
+    background-color: #a52a2a;
+}
+
+.btn-secondary:hover {
+    background-color: #8b5147;
+}
+
+/* First item in ordered lists */
+ol li:first-child {
+    font-weight: 600;
+}
+
+/* Alternate table row colours */
+tbody tr:nth-child(even) {
+    background-color: #f5e5df;
+}
+
+/* Your turn 1: Card hover */
+.card:hover {
+    background-color: #f5b3a0;
+}
+
+/* Your turn 2: Links to your own HTML pages */
+a[href$=".html"]::after {
+    content: " →";
+}
+
