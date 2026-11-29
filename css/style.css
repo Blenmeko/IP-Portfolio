@@ -29,7 +29,6 @@ h1 {
   text-align: center;
   font-size: 2.5rem;
   font-weight: 700;
-  font-display: block;
   font-family:
     Bricolage Grotesque,
     Redaction 35,
@@ -210,7 +209,7 @@ tbody tr:nth-child(even) {
 }
 
 
-a[href$=".html"]::after {
+body a[href$=".html"]:not(nav a)::after {
     content: " →";
 }
 
@@ -353,5 +352,89 @@ caption {
 
 ul ul {
     list-style-type: square;
+}
+
+/* Part A — Header gradient and pattern */
+header {
+    background-image:
+        url("../images/pattern.png"),
+        linear-gradient(135deg, #c76f55, #8b5147);
+    background-repeat: repeat, no-repeat;
+    background-position: center, center;
+    background-size: auto, cover;
+    color: white;
+}
+
+/* Part B — Header text */
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: #f5b3a0;
+    background-image: none;
+    color: #342521;
+}
+
+/* Part C — Contact background photo */
+#contact {
+    background-image:
+        linear-gradient(
+            rgba(255, 248, 244, 0.88),
+            rgba(255, 248, 244, 0.88)
+        ),
+        url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Part D — Radial gradient and footer */
+aside {
+    background-image:
+        radial-gradient(circle at top left, #fff3dc, #fff8f4 70%);
+}
+
+footer {
+    background-color: #342521;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+dialog::backdrop {
+    background-color: rgba(52, 37, 33, 0.6);
+}
+
+/* Part E — Image opacity */
+.card img {
+    opacity: 0.85;
+    transition: opacity 0.3s ease;
+}
+
+.card:hover img {
+    opacity: 1;
+}
+
+/* Your turn — Gradient buttons */
+.btn {
+    background-image: linear-gradient(135deg, #f5b3a0, #c76f55);
+}
+
+header .btn {
+    background-image: none;
+    background-color: #f5b3a0;
 }
 
