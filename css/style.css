@@ -437,4 +437,15 @@ header .btn {
     background-image: none;
     background-color: #f5b3a0;
 }
-
+    .screenshot{
+        float:left;
+        width: 45%;
+        margin: 0 1.5rem 1rem 0;
+    }
+    article h3,
+    article details {
+        clear: both;
+    }
+    article {
+        overflow:auto;
+    }
