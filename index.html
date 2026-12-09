@@ -77,84 +77,108 @@ onclick="document.getElementById('hireDialog').close()">Close</button>
      </iframe>
    </aside>
   
-   <section id="skills" class="content-section">
- <h2>Skills</h2>
+   
+<section id="skills" class="content-section">
+    <h2>Skills</h2>
 
- <ul>
-    <li>Programming Languages
-        <ul>
-            <li>C++</li>
-            <li>Python (learning)</li>
-        </ul>
-    </li>
+    <div class="skills-grid">
 
-    <li>Web Development
-        <ul>
-            <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-            <li><abbr title="Cascading Style Sheets">CSS</abbr> (learning)</li>
-        </ul>
-    </li>
+        <!-- Skills List -->
+        <div>
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>C++</li>
+                        <li>Python (learning)</li>
+                    </ul>
+                </li>
 
-    <li>Tools and Platforms
-        <ul>
-            <li>Power Apps</li>
-        </ul>
-    </li>
-     <li>Soft Skills 
-        <ul> 
-            <li>Teamwork</li> 
-            <li>Presenting</li> 
-        </ul> 
-    </li>
-</ul>
- <h3>Skill Levels</h3>
-<p class="skill-row">
-<label for="lvl-html">HTML</label>
-<meter id="lvl-html" value="0.4" min="0" max="1">40%</meter>
-</p>
-<p class="skill-row">
-<label for="lvl-python">Python</label>
-<meter id="lvl-python" value="0.3" min="0" max="1">30%</meter>
-</p>
-<p class="skill-row">
-<label for="lvl-js">JavaScript</label>
-<meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7"
-optimum="1">20%</meter>
-</p>
-<p class="skill-row">
-    <label for="lvl-powerapps">Power Apps</label>
-    <meter id="lvl-powerapps" value="0.8" min="0" max="1">80%</meter>
-</p>
-<canvas id="skillChart" width="300" height="150">
-    Bar chart showing my skill levels
-</canvas>
-<h3>My Learning Roadmap</h3>
+                <li>Web Development
+                    <ul>
+                        <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                        <li><abbr title="Cascading Style Sheets">CSS</abbr> (learning)</li>
+                    </ul>
+                </li>
 
-<ol type="1">
-    <li>Master HTML structure and content</li>
-    <li>Learn CSS layout and design</li>
-    <li>Learn JavaScript and the DOM</li>
-    <li>Learn PHP and databases</li>
-    <li>Deploy my portfolio online</li>
-</ol>
- 
-<h3>Tools I Use</h3>
+                <li>Tools and Platforms
+                    <ul>
+                        <li>Power Apps</li>
+                    </ul>
+                </li>
 
- <dl>
-    <dt>VS Code</dt>
-    <dd>The code editor I use for my portfolio labs.</dd>
+                <li>Soft Skills
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Presenting</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
 
-    <dt>Chrome DevTools</dt>
-    <dd>Inspects web pages and helps me find HTML and CSS mistakes.</dd>
+        <!-- Skill Levels -->
+        <div>
+            <h3>Skill Levels</h3>
 
-    <dt>Git and GitHub</dt>
-    <dd>Tracks changes to my code and stores my projects online.</dd>
- </dl>
+            <p class="skill-row">
+                <label for="lvl-html">HTML</label>
+                <meter id="lvl-html" value="0.4" min="0" max="1">40%</meter>
+            </p>
 
-</section> 
+            <p class="skill-row">
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.3" min="0" max="1">30%</meter>
+            </p>
+
+            <p class="skill-row">
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+            </p>
+
+            <p class="skill-row">
+                <label for="lvl-powerapps">Power Apps</label>
+                <meter id="lvl-powerapps" value="0.8" min="0" max="1">80%</meter>
+            </p>
+
+            <canvas id="skillChart" width="300" height="150">
+                Bar chart showing my skill levels
+            </canvas>
+        </div>
+
+        <!-- Learning Roadmap -->
+        <div>
+            <h3>My Learning Roadmap</h3>
+
+            <ol type="1">
+                <li>Master HTML structure and content</li>
+                <li>Learn CSS layout and design</li>
+                <li>Learn JavaScript and the DOM</li>
+                <li>Learn PHP and databases</li>
+                <li>Deploy my portfolio online</li>
+            </ol>
+        </div>
+
+        <!-- Tools I Use -->
+        <div>
+            <h3>Tools I Use</h3>
+
+            <dl>
+                <dt>VS Code</dt>
+                <dd>The code editor I use for my portfolio labs.</dd>
+
+                <dt>Chrome DevTools</dt>
+                <dd>Inspects web pages and helps me find HTML and CSS mistakes.</dd>
+
+                <dt>Git and GitHub</dt>
+                <dd>Tracks changes to my code and stores my projects online.</dd>
+            </dl>
+        </div>
+
+    </div>
+</section>
   <section id="projects" class="content-section">
     <h2>Projects</h2>
-   <article>
+    <div class="project-grid">
+   <article class ="card">
    <h3>Power Apps Inventory Management System
     <span class ="badge">New</span>
    </h3>
@@ -163,20 +187,21 @@ optimum="1">20%</meter>
      width="400" height="250">
       <p>A Microsoft Power Apps canvas application for managing shared inventory. It uses Dataverse to store item information and supports browsing, searching, filtering, viewing item details, and managing reservations.</p>
    </article>
-    <article>
+    <article class ="card">
     <h3>Online Freelancing Website</h3>
     <img src="images/hackaton-project.png"
      alt="The home page of the project."
      width="400" height="250">
     <p>A group project for a website where people can find jobs and offer their services.</p>
     </article>
-    <article>
+    <article class="card">
     <h3>GDG Web Project: Movie Site</h3>
     <img src="images/GDG-project.png"
      alt="The home page of the project."
      width="400" height="250">
     <p>A group project using HTML, CSS, and JavaScript.</p>
     </article>
+    </div>
     <article>
     <h3>My First Program</h3>
     <p>The first thing I wrote in C++ was <code>#include iosteam;</code>.
